@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+env/
+
+# Conda
+.conda/
+environment.lock.yml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files (large binaries — don't commit these)
+*.pkl
+*.pickle
+*.model
+*.lgb
+*.onnx
+
+# Results you haven't curated yet
+*.log
+
+# macOS
+.DS_Store

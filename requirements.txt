@@ -1,0 +1,4 @@
+numpy @ file:///Users/runner/miniforge3/conda-bld/bld/rattler-build_numpy_1770098395/work/dist/numpy-2.4.2-cp311-cp311-macosx_11_0_arm64.whl#sha256=4dd287d918a5abd30328a2f5bfa74bb734d8f9e7f12ce6a5675e4ae338b805c6
+scikit-learn @ file:///Users/runner/miniforge3/conda-bld/scikit-learn_1726039766152/work/dist/scikit_learn-1.5.1-cp311-cp311-macosx_11_0_arm64.whl#sha256=5e3e2c6fe7099d30a167118aefd821a4e71a1c3348236b860eb3a576ddd6fca5
+timber-compiler==0.1.0
+xgboost==2.1.1
