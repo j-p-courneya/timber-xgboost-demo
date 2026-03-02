@@ -55,3 +55,5 @@ devices, real-time scoring), this is a meaningful architectural option.
 - macOS / Linux
 - GCC or Clang (for Timber's C compilation step)
 - Conda (recommended) or pip
+
+[![Lint](https://github.com/yourusername/timber-xgboost-demo/actions/workflows/lint.yml/badge.svg)](https://github.com/yourusername/timber-xgboost-demo/actions/workflows/lint.yml)
